@@ -1,0 +1,24 @@
+ЛР7 — шаблон класу DynString<TPos> (варіант 7)
+--- DynString<int>, sizeof(TPos) = 4 ---
+   s = "template classes in C++" (довжина 23),  f = "##########" (довжина 10)
+   s.GetChar(9) = 'c';  copy.SetChar(9, 'C') -> "template Classes in C++"
+   s.Find("class") = 9;  s.Find("xyz") = -1 (npos);  позиція -1 — поза межами рядка
+--- DynString<short>, sizeof(TPos) = 2 ---
+   s = "template classes in C++" (довжина 23),  f = "##########" (довжина 10)
+   s.GetChar(9) = 'c';  copy.SetChar(9, 'C') -> "template Classes in C++"
+   s.Find("class") = 9;  s.Find("xyz") = -1 (npos);  позиція -1 — поза межами рядка
+--- DynString<unsigned>, sizeof(TPos) = 4 ---
+   s = "template classes in C++" (довжина 23),  f = "##########" (довжина 10)
+   s.GetChar(9) = 'c';  copy.SetChar(9, 'C') -> "template Classes in C++"
+   s.Find("class") = 9;  s.Find("xyz") = 4294967295 (npos);  позиція 4294967295 — поза межами рядка
+--- DynString<long long>, sizeof(TPos) = 8 ---
+   s = "template classes in C++" (довжина 23),  f = "##########" (довжина 10)
+   s.GetChar(9) = 'c';  copy.SetChar(9, 'C') -> "template Classes in C++"
+   s.Find("class") = 9;  s.Find("xyz") = -1 (npos);  позиція -1 — поза межами рядка
+--- DynString<unsigned char>, sizeof(TPos) = 1 ---
+   s = "template classes in C++" (довжина 23),  f = "##########" (довжина 10)
+   s.GetChar(9) = 'c';  copy.SetChar(9, 'C') -> "template Classes in C++"
+   s.Find("class") = 9;  s.Find("xyz") = 255 (npos);  позиція 255 — поза межами рядка
+--- Обмеження типу позиції: рядок із 300 символів у DynString<unsigned char> ---
+   помилка: довжина рядка не вміщується в тип позиції (максимум 255)
+Кінець програми. Результати збережено в output.txt

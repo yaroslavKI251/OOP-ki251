@@ -1,0 +1,17 @@
+# Вхідні дані ЛР2: init <потужність, Вт> <пил, л>, далі команди
+init 1200 0.4
+on
+plug
+on
+off 30 0.02
+power 1700
+power 1450
+on
+off 35 0.025
+on
+off 10 0.03
+on
+empty
+on
+off 20 0.015
+unplug

@@ -1,0 +1,17 @@
+1200 3.5
+1200 1.2
+# сценарій команд
+on
+plug
+power 1800
+power 1400
+on
+off 25 0.03
+on
+off 20 0.025
+on
+empty
+on
+off 10 0.02
+vacuum
+unplug
